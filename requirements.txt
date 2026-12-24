@@ -1,0 +1,10 @@
+faiss-cpu
+langdetect
+numpy
+openai
+PyPDF2
+python-docx
+sentence-transformers
+spacy
+torch
+transformers
